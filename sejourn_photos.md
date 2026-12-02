@@ -1,9 +1,10 @@
 # Séjourné — EU Audiovisual Media
 
-_Last updated: 2026-12-02 · 84 item(s) logged_
+_Last updated: 2026-12-02 · 85 item(s) logged_
 
 | Date | Type | Title | Link |
 |------|------|-------|------|
+| 2026-12-02 | 📷 | Weekly college meeting of the von der Leyen Commission, 02/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071150) |
 | 2026-12-02 | 📷 | Weekly college meeting of the von der Leyen Commission, 02/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071150) |
 | 2026-12-02 | 📷 | Weekly college meeting of the von der Leyen Commission, 02/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071150) |
 | 2026-11-24 | 📷 | Weekly College meeting of the von der Leyen Commission, 24/11/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071087) |
