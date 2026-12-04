@@ -1,9 +1,10 @@
 # Séjourné — EU Audiovisual Media
 
-_Last updated: 2026-12-02 · 85 item(s) logged_
+_Last updated: 2026-12-04 · 86 item(s) logged_
 
 | Date | Type | Title | Link |
 |------|------|-------|------|
+| 2026-12-03 | 🎥 | Competitiveness Council (Internal Market and Industry) | [View](https://audiovisual.ec.europa.eu/en/media/video/I-286423) |
 | 2026-12-02 | 📷 | Weekly college meeting of the von der Leyen Commission, 02/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071150) |
 | 2026-12-02 | 📷 | Weekly college meeting of the von der Leyen Commission, 02/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071150) |
 | 2026-12-02 | 📷 | Weekly college meeting of the von der Leyen Commission, 02/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071150) |
