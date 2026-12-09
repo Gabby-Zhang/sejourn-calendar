@@ -1,6 +1,6 @@
 # Séjourné — EU Audiovisual Media
 
-_Last updated: 2026-12-09 · 112 item(s) logged_
+_Last updated: 2026-12-09 · 114 item(s) logged_
 
 | Date | Type | Title | Link |
 |------|------|-------|------|
@@ -29,6 +29,8 @@ _Last updated: 2026-12-09 · 112 item(s) logged_
 | 2026-12-09 | 📷 | Read-out of the weekly meeting of the von der Leyen Commission by  Stéphane Séjourné, Executive Vice-President of the European Commission, and Maroš Šefčovič, European Commissioner, on DiversifyEU | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071231) |
 | 2026-12-09 | 📷 | Read-out of the weekly meeting of the von der Leyen Commission by  Stéphane Séjourné, Executive Vice-President of the European Commission, and Maroš Šefčovič, European Commissioner, on DiversifyEU | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071231) |
 | 2026-12-09 | 📷 | Read-out of the weekly meeting of the von der Leyen Commission by  Stéphane Séjourné, Executive Vice-President of the European Commission, and Maroš Šefčovič, European Commissioner, on DiversifyEU | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071231) |
+| 2026-12-09 | 🎥 | College read-out / Press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ and Commissioner Maroš ŠEFČOVIČ on DiversifyEU | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299219) |
+| 2026-12-09 | 🎥 | College read-out / Press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ and Commissioner Maroš ŠEFČOVIČ on DiversifyEU | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299240) |
 | 2026-12-03 | 🎥 | Competitiveness Council (Internal Market and Industry) | [View](https://audiovisual.ec.europa.eu/en/media/video/I-286423) |
 | 2026-12-03 | 🎥 | Competitiveness Council (Internal Market and Industry) | [View](https://audiovisual.ec.europa.eu/en/media/video/I-298939) |
 | 2026-12-02 | 📷 | Weekly college meeting of the von der Leyen Commission, 02/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071150) |
