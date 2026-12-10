@@ -1,9 +1,13 @@
 # Séjourné — EU Audiovisual Media
 
-_Last updated: 2026-12-09 · 115 item(s) logged_
+_Last updated: 2026-12-10 · 128 item(s) logged_
 
 | Date | Type | Title | Link |
 |------|------|-------|------|
+| 2026-12-10 | 🎥 | EC press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299174) |
+| 2026-12-10 | 🎥 | EC press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299283) |
+| 2026-12-10 | 🎥 | EC press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/video/I-298932) |
+| 2026-12-10 | 🎥 | EC press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299271) |
 | 2026-12-09 | 🎥 | College read-out / Press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ and Commissioner Maroš ŠEFČOVIČ on DiversifyEU | [View](https://audiovisual.ec.europa.eu/en/media/video/I-298810) |
 | 2026-12-09 | 🎥 | College read-out / Press conference by Executive Vice-President Stéphane SÉJOURNÉ and Commissioner Maroš ŠEFČOVIČ on DiversifyEU | [View](https://audiovisual.ec.europa.eu/en/media/video/I-298811) |
 | 2026-12-09 | 🎥 | College read-out / Press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ and Commissioner Maroš ŠEFČOVIČ on DiversifyEU | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299218) |
@@ -63,6 +67,15 @@ _Last updated: 2026-12-09 · 115 item(s) logged_
 | 2026-11-11 | 📷 | Weekly college meeting of the von der Leyen Commission, 11/11/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-070940) |
 | 2026-11-11 | 📷 | Weekly college meeting of the von der Leyen Commission, 11/11/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-070940) |
 | 2026-11-11 | 📷 | Weekly college meeting of the von der Leyen Commission, 11/11/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-070940) |
+| 2026-11-10 | 📷 | Press conference by Stéphane Séjourné, Executive Vice-President of the European Commission, on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071239) |
+| 2026-11-10 | 📷 | Press conference by Stéphane Séjourné, Executive Vice-President of the European Commission, on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071239) |
+| 2026-11-10 | 📷 | Press conference by Stéphane Séjourné, Executive Vice-President of the European Commission, on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071239) |
+| 2026-11-10 | 📷 | Press conference by Stéphane Séjourné, Executive Vice-President of the European Commission, on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071239) |
+| 2026-11-10 | 📷 | Press conference by Stéphane Séjourné, Executive Vice-President of the European Commission, on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071239) |
+| 2026-11-10 | 📷 | Press conference by Stéphane Séjourné, Executive Vice-President of the European Commission, on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071239) |
+| 2026-11-10 | 📷 | Press conference by Stéphane Séjourné, Executive Vice-President of the European Commission, on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071239) |
+| 2026-11-10 | 📷 | Press conference by Stéphane Séjourné, Executive Vice-President of the European Commission, on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071239) |
+| 2026-11-10 | 📷 | Press conference by Stéphane Séjourné, Executive Vice-President of the European Commission, on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071239) |
 | 2026-10-29 | 📷 | Visit of Stéphane Séjourné, Executive Vice-President of the European Commission, to Canada | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-070839) |
 | 2026-10-29 | 📷 | Participation of Ursula von der Leyen, President of the European Commission, in the EU - Canada Summit, in Montreal | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-070845) |
 | 2026-10-29 | 📷 | Visit of Stéphane Séjourné, Executive Vice-President of the European Commission, to Canada | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-070839) |
