@@ -1,11 +1,14 @@
 # Séjourné — EU Audiovisual Media
 
-_Last updated: 2026-12-15 · 130 item(s) logged_
+_Last updated: 2026-12-15 · 133 item(s) logged_
 
 | Date | Type | Title | Link |
 |------|------|-------|------|
 | 2026-12-15 | 📷 | Weekly college meeting of the von der Leyen Commission, 15/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071266) |
 | 2026-12-15 | 📷 | Weekly college meeting of the von der Leyen Commission, 15/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071266) |
+| 2026-12-15 | 🎥 | EP Plenary Session EU Emissions Trading System | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299163) |
+| 2026-12-15 | 🎥 | EC Press conference by European Commission Executive Vice-Presidents Teresa RIBERA and Stéphane SÉJOURNÉ and Commissioner Jessika ROSWALL on the Circular Economy Act | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299326) |
+| 2026-12-15 | 🎥 | EC Press conference by European Commission Executive Vice-Presidents Teresa RIBERA and Stéphane SÉJOURNÉ and Commissioner Jessika ROSWALL on the Circular Economy Act (details to follow) | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299657) |
 | 2026-12-10 | 🎥 | EC press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299174) |
 | 2026-12-10 | 🎥 | EC press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299283) |
 | 2026-12-10 | 🎥 | EC press conference by European Commission Executive Vice-President Stéphane SÉJOURNÉ on the European Product Act | [View](https://audiovisual.ec.europa.eu/en/media/video/I-298932) |
