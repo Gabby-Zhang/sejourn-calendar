@@ -1,6 +1,6 @@
 # Séjourné — EU Audiovisual Media
 
-_Last updated: 2026-12-17 · 153 item(s) logged_
+_Last updated: 2026-12-17 · 155 item(s) logged_
 
 | Date | Type | Title | Link |
 |------|------|-------|------|
@@ -8,6 +8,8 @@ _Last updated: 2026-12-17 · 153 item(s) logged_
 | 2026-12-17 | 🎥 | EP Plenary Session Recent revelations on the weaponisation of digital advertising for zero-click spyware | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299202) |
 | 2026-12-17 | 🎥 | EP Plenary Session Deliberations of the Committee on Petitions in 2025 | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299203) |
 | 2026-12-17 | 🎥 | EP Plenary Session Deliberations of the Committee on Petitions in 2025 | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299205) |
+| 2026-12-17 | 🎥 | EP Plenary Session Deliberations of the Committee on Petitions in 2025 | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299206) |
+| 2026-12-17 | 🎥 | EP Plenary Session Deliberations of the Committee on Petitions in 2025 | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299208) |
 | 2026-12-15 | 📷 | Weekly college meeting of the von der Leyen Commission, 15/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071266) |
 | 2026-12-15 | 📷 | Weekly college meeting of the von der Leyen Commission, 15/12/2026 | [View](https://audiovisual.ec.europa.eu/en/media/photo/P-071266) |
 | 2026-12-15 | 🎥 | EP Plenary Session EU Emissions Trading System | [View](https://audiovisual.ec.europa.eu/en/media/video/I-299163) |
