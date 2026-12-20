@@ -1117,6 +1117,47 @@ def _trip_days(text: str) -> int:
     return int(v) if v.isdigit() else _FR_NUM.get(v, 1)
 
 
+# Same test as sa-archive's scripts/schedule_similarity.py (keep the two in step).
+# Playbook used to re-insert his entries on every run in fresh wording (2026-12-02:
+# the Hollande meeting eight times), so the table can hold several rows per event.
+_SIM_STOP = {"de", "la", "le", "les", "des", "du", "et", "a", "au", "en", "avec", "il", "s", "the",
+             "of", "and", "in", "to", "mr", "ms", "sejourne", "stephane", "attal", "gabriel",
+             "executive", "vice", "president", "commissaire", "europeen", "charge", "puis", "ensuite"}
+
+
+def _sim_norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def _similar_titles(a: str, b: str) -> bool:
+    if _sim_norm(a) == _sim_norm(b):
+        return True
+    wa = {w for w in _sim_norm(a).split() if len(w) > 2 and w not in _SIM_STOP}
+    wb = {w for w in _sim_norm(b).split() if len(w) > 2 and w not in _SIM_STOP}
+    return bool(wa and wb) and len(wa & wb) / min(len(wa), len(wb)) >= 0.6
+
+
+def _collapse_known_duplicates(rows: list) -> list:
+    """One row per event: same day + similar title. Manual / Telegram rows win,
+    otherwise the earliest-inserted one."""
+    pref = lambda r: (not any(t in (r.get("description") or "") for t in ("[MANUAL]", "[TELEGRAM]")),
+                      r.get("id") or 0)
+    kept, dropped = [], 0
+    for row in sorted(rows, key=pref):
+        d, t = str(row.get("event_date") or "")[:10], row.get("title") or ""
+        if any(str(k.get("event_date") or "")[:10] == d and _similar_titles(k.get("title") or "", t)
+               for k in kept):
+            dropped += 1
+            continue
+        kept.append(row)
+    if dropped:
+        print(f"[Supabase] collapsed {dropped} duplicate known engagement(s).")
+    kept.sort(key=lambda r: (str(r.get("event_date") or ""), r.get("id") or 0))
+    return kept
+
+
 def scrape_from_supabase() -> list:
     if not (SUPABASE_URL and SUPABASE_KEY):
         print("[Supabase] no SUPABASE_URL/SUPABASE_KEY — skipping known engagements.")
@@ -1125,14 +1166,15 @@ def scrape_from_supabase() -> list:
     try:
         r = requests.get(f"{SUPABASE_URL}/rest/v1/schedule", headers={
             "apikey": SUPABASE_KEY, "Authorization": f"Bearer {SUPABASE_KEY}"}, params={
-            "select": "event_date,title,location,description,source_url",
+            "select": "id,event_date,title,location,description,source_url",
             "person": f"eq.{SS_PERSON}", "event_date": f"gte.{since}",
-            "order": "event_date.asc", "limit": "200"}, timeout=20)
+            "order": "event_date.asc,id.asc", "limit": "500"}, timeout=20)
         r.raise_for_status()
         rows = r.json()
     except (requests.RequestException, ValueError) as e:
         print(f"[Supabase] fetch failed: {e}")
         return []
+    rows = _collapse_known_duplicates(rows)
     today, events = date.today().isoformat(), []
     for row in rows:
         row = _apply_known_override(row)
@@ -1223,6 +1265,28 @@ def _title_tokens(title: str) -> set:
             if len(w) >= 4 and w not in _EUAV_STOPWORDS}
 
 
+def drop_known_duplicates(events: list) -> list:
+    """Old copies of sa-archive rows stay in the ICS history (the ones naming him
+    survive scrape_from_ics), so collapsing the Supabase rows is not enough: also
+    drop known-engagement entries that repeat another one on the same day with a
+    similar title. Live rows come first in `events`, so they are the ones kept.
+    Official-source entries are never touched."""
+    def is_known(e):
+        return e.get("source") == "known" or "sa-archive schedule" in e.get("ics_desc", "")
+    kept, out, dropped = {}, [], 0
+    for e in events:
+        if is_known(e):
+            same_day = kept.setdefault(e["date"], [])
+            if any(_similar_titles(k, e["title"]) for k in same_day):
+                dropped += 1
+                continue
+            same_day.append(e["title"])
+        out.append(e)
+    if dropped:
+        print(f"[Known] dropped {dropped} duplicate known engagement(s).")
+    return out
+
+
 def drop_euav_duplicates(events: list) -> list:
     """Drop a photo-library event when another event the same day is clearly the
     same activity (≥2 shared distinctive words). Photo captions only fill gaps;
@@ -1302,6 +1366,7 @@ def collect_all_events() -> list:
 
     out = drop_transparency_duplicates(list(merged.values()))
     out = drop_euav_duplicates(out)
+    out = drop_known_duplicates(out)
     # Predictions are regenerated each run: drop last run's copies first.
     out = [e for e in out if COLLEGE_TAG not in e.get("ics_desc", "")]
     out += predict_college_meetings(out)
